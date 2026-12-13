@@ -16,4 +16,8 @@ Juno Silvermoon's fight system · Plugin by Cilian · Dalamud API 15
 
 Pick staff or type guest names. Only save permanent fighters. Saved changes stay on this computer.
 
-Enter initiative for both fighters each round. Both fighters reroll every tie, regardless of POW. Enter two attacks for the opening fighter. Each original 9 or 10 earns one extra roll. Copy damage before announcing the counter. Repeat until KO. Paste each announcement into chat manually.
+Enter initiative for both fighters each round. Both fighters reroll every tie, regardless of POW. 
+Enter two attacks for the opening fighter. Each original 9 or 10 earns one extra roll. 
+Copy damage before announcing the counter. 
+Repeat until KO. P
+aste each announcement into chat manually.
