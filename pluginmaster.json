@@ -1,0 +1,22 @@
+[
+  {
+    "Author": "Cilian",
+    "Name": "Knockouts Referee",
+    "InternalName": "KnockoutsRef",
+    "AssemblyVersion": "1.2.0.0",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Punchline": "Run Knockouts fights with /koref.",
+    "Description": "Juno Silvermoon's fight system. Enter rolls, track HP and copy ring announcements with /koref.",
+    "RepoUrl": "https://github.com/WalkerWatch/KnockoutsPlugins",
+    "IconUrl": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KO.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KnockoutsRef-Managers-v1.2.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KnockoutsRef-Managers-v1.2.zip",
+    "LastUpdate": "1797192230",
+    "Tags": [
+      "roleplay",
+      "knockouts",
+      "referee"
+    ]
+  }
+]
