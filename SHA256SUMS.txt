@@ -1,1 +1,1 @@
-3d31711b637281ec2b884b68162a6474b95bbea55f38a4c87f63f22d599abab6  KnockoutsRef-Managers-v1.2.2.zip
+63ecc6b53ffd50802040cfb7e26b6ff4573b98f5eeb367642190f8a969715f85  KnockoutsRef-Managers-v2.0.0.zip

@@ -3,21 +3,21 @@
     "Author": "Cilian",
     "Name": "Knockouts Referee",
     "InternalName": "KnockoutsRef",
-    "AssemblyVersion": "1.2.2.0",
+    "AssemblyVersion": "2.0.0.0",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Punchline": "Run Knockouts fights with /koref.",
-    "Description": "Juno Silvermoon's fight system. Enter rolls, track HP and copy ring announcements with /koref.",
+    "Description": "Run Juno Silvermoon's fight system with /koref. Optional shared roster and fight history for authorized managers.",
     "RepoUrl": "https://github.com/WalkerWatch/KnockoutsPlugins",
     "IconUrl": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KnockoutsRef-icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KnockoutsRef-Managers-v1.2.2.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KnockoutsRef-Managers-v1.2.2.zip",
-    "LastUpdate": "1797193550",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KnockoutsRef-Managers-v2.0.0.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/WalkerWatch/KnockoutsPlugins/main/KnockoutsRef-Managers-v2.0.0.zip",
+    "LastUpdate": "1797443726",
     "Tags": [
       "roleplay",
       "knockouts",
       "referee"
     ],
-    "Changelog": "Added a square KO logo for the Dalamud Plugin Installer."
+    "Changelog": "Optional shared roster, manager keys and confirmed fight history. Local mode remains available."
   }
 ]
